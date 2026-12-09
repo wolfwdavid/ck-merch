@@ -1,0 +1,15 @@
+{
+	"slug": "merch",
+	"name": "Merch",
+	"version": "1.0.0",
+	"blurb": "Plans for Ana Not Ana merchandise, including Break Up Letters and ATOA prints, clothing, Pillowland items and workshop tickets, with print-ready chapbooks.",
+	"repo": "wolfwdavid/ck-merch",
+	"live": "https://wolfwdavid.github.io/ck-merch/",
+	"data": {
+		"kind": "collection",
+		"notes": 2,
+		"images": 0,
+		"documents": 8,
+		"media": 0
+	}
+}
